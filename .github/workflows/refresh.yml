@@ -1,0 +1,24 @@
+name: Refresh live VPN configs
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"   # every hour
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 prune.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add -A configs README.md live.json
+          git commit -m "Live configs $(date -u '+%F %H:%M UTC')" || exit 0
+          git push
