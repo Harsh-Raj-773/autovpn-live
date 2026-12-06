@@ -1,767 +1,767 @@
 {
-  "checked_at": "2026-12-05 19:14 UTC",
+  "checked_at": "2026-12-06 00:58 UTC",
   "live": [
     {
-      "file": "server_92_RU.ovpn",
-      "proto": "udp",
-      "host": "46.191.186.184",
-      "port": 8134,
-      "alive": true,
-      "ms": 147
-    },
-    {
-      "file": "server_41_JP.ovpn",
-      "proto": "udp",
-      "host": "133.32.180.119",
-      "port": 5642,
-      "alive": true,
-      "ms": 176
-    },
-    {
-      "file": "server_9_JP.ovpn",
+      "file": "server_23_CA.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.105",
-      "port": 443,
+      "host": "70.79.233.9",
+      "port": 995,
       "alive": true,
-      "ms": 417
+      "ms": 183
+    },
+    {
+      "file": "server_82_JP.ovpn",
+      "proto": "udp",
+      "host": "138.64.250.139",
+      "port": 34937,
+      "alive": true,
+      "ms": 187
+    },
+    {
+      "file": "server_86_RU.ovpn",
+      "proto": "udp",
+      "host": "94.245.145.236",
+      "port": 1805,
+      "alive": true,
+      "ms": 215
+    },
+    {
+      "file": "server_45_TH.ovpn",
+      "proto": "udp",
+      "host": "184.22.69.207",
+      "port": 1242,
+      "alive": true,
+      "ms": 252
     },
     {
       "file": "server_4_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.3",
+      "host": "219.100.37.207",
       "port": 443,
       "alive": true,
-      "ms": 420
-    },
-    {
-      "file": "server_5_JP.ovpn",
-      "proto": "tcp",
-      "host": "219.100.37.199",
-      "port": 443,
-      "alive": true,
-      "ms": 420
-    },
-    {
-      "file": "server_6_JP.ovpn",
-      "proto": "tcp",
-      "host": "219.100.37.22",
-      "port": 443,
-      "alive": true,
-      "ms": 420
+      "ms": 339
     },
     {
       "file": "server_8_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.88",
+      "host": "219.100.37.54",
       "port": 443,
       "alive": true,
-      "ms": 421
+      "ms": 339
     },
     {
-      "file": "server_3_JP.ovpn",
+      "file": "server_5_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.49",
+      "host": "219.100.37.176",
       "port": 443,
       "alive": true,
-      "ms": 431
+      "ms": 340
+    },
+    {
+      "file": "server_9_JP.ovpn",
+      "proto": "tcp",
+      "host": "219.100.37.102",
+      "port": 443,
+      "alive": true,
+      "ms": 341
     },
     {
       "file": "server_7_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.179",
+      "host": "219.100.37.87",
       "port": 443,
       "alive": true,
-      "ms": 435
-    },
-    {
-      "file": "server_0_JP.ovpn",
-      "proto": "tcp",
-      "host": "219.100.37.193",
-      "port": 443,
-      "alive": true,
-      "ms": 467
-    },
-    {
-      "file": "server_35_KR.ovpn",
-      "proto": "tcp",
-      "host": "61.254.51.18",
-      "port": 995,
-      "alive": true,
-      "ms": 554
+      "ms": 347
     },
     {
       "file": "server_26_JP.ovpn",
       "proto": "tcp",
-      "host": "115.179.206.241",
+      "host": "219.100.37.60",
       "port": 443,
       "alive": true,
-      "ms": 558
-    },
-    {
-      "file": "server_2_JP.ovpn",
-      "proto": "tcp",
-      "host": "219.100.37.207",
-      "port": 443,
-      "alive": true,
-      "ms": 574
-    },
-    {
-      "file": "server_20_RO.ovpn",
-      "proto": "tcp",
-      "host": "217.138.212.62",
-      "port": 443,
-      "alive": true,
-      "ms": 594
-    },
-    {
-      "file": "server_34_US.ovpn",
-      "proto": "tcp",
-      "host": "73.13.201.208",
-      "port": 1201,
-      "alive": true,
-      "ms": 660
-    },
-    {
-      "file": "server_38_NL.ovpn",
-      "proto": "tcp",
-      "host": "217.120.147.214",
-      "port": 1574,
-      "alive": true,
-      "ms": 812
-    },
-    {
-      "file": "server_39_BR.ovpn",
-      "proto": "tcp",
-      "host": "187.57.21.173",
-      "port": 995,
-      "alive": true,
-      "ms": 872
-    },
-    {
-      "file": "server_11_JP.ovpn",
-      "proto": "tcp",
-      "host": "219.100.37.167",
-      "port": 443,
-      "alive": true,
-      "ms": 916
+      "ms": 350
     },
     {
       "file": "server_13_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.103",
+      "host": "219.100.37.23",
       "port": 443,
       "alive": true,
-      "ms": 917
+      "ms": 351
     },
     {
-      "file": "server_29_JP.ovpn",
+      "file": "server_30_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.10",
+      "host": "219.100.37.212",
       "port": 443,
       "alive": true,
-      "ms": 917
+      "ms": 355
     },
     {
-      "file": "server_10_JP.ovpn",
+      "file": "server_0_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.128",
+      "host": "219.100.37.179",
       "port": 443,
       "alive": true,
-      "ms": 918
-    },
-    {
-      "file": "server_42_JP.ovpn",
-      "proto": "tcp",
-      "host": "103.152.178.63",
-      "port": 443,
-      "alive": true,
-      "ms": 932
+      "ms": 356
     },
     {
       "file": "server_28_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.13",
+      "host": "219.100.37.214",
       "port": 443,
       "alive": true,
-      "ms": 934
+      "ms": 360
     },
     {
-      "file": "server_14_JP.ovpn",
+      "file": "server_11_JP.ovpn",
       "proto": "tcp",
-      "host": "159.28.242.14",
-      "port": 1856,
+      "host": "219.100.37.164",
+      "port": 443,
       "alive": true,
-      "ms": 950
+      "ms": 368
     },
     {
-      "file": "server_19_JP.ovpn",
+      "file": "server_6_JP.ovpn",
       "proto": "tcp",
-      "host": "27.84.184.174",
-      "port": 1292,
+      "host": "219.100.37.173",
+      "port": 443,
       "alive": true,
-      "ms": 960
+      "ms": 370
     },
     {
-      "file": "server_55_JP.ovpn",
+      "file": "server_10_JP.ovpn",
       "proto": "tcp",
-      "host": "106.168.89.126",
-      "port": 1492,
+      "host": "219.100.37.126",
+      "port": 443,
       "alive": true,
-      "ms": 966
-    },
-    {
-      "file": "server_48_JP.ovpn",
-      "proto": "tcp",
-      "host": "133.218.182.132",
-      "port": 1817,
-      "alive": true,
-      "ms": 969
-    },
-    {
-      "file": "server_36_KR.ovpn",
-      "proto": "tcp",
-      "host": "114.205.246.213",
-      "port": 1463,
-      "alive": true,
-      "ms": 970
-    },
-    {
-      "file": "server_52_JP.ovpn",
-      "proto": "tcp",
-      "host": "221.45.42.147",
-      "port": 1469,
-      "alive": true,
-      "ms": 970
-    },
-    {
-      "file": "server_82_KR.ovpn",
-      "proto": "tcp",
-      "host": "125.139.26.49",
-      "port": 1679,
-      "alive": true,
-      "ms": 975
-    },
-    {
-      "file": "server_51_JP.ovpn",
-      "proto": "tcp",
-      "host": "126.110.75.168",
-      "port": 1611,
-      "alive": true,
-      "ms": 976
-    },
-    {
-      "file": "server_27_KR.ovpn",
-      "proto": "tcp",
-      "host": "211.38.23.246",
-      "port": 995,
-      "alive": true,
-      "ms": 980
-    },
-    {
-      "file": "server_17_JP.ovpn",
-      "proto": "tcp",
-      "host": "60.71.4.56",
-      "port": 1393,
-      "alive": true,
-      "ms": 984
-    },
-    {
-      "file": "server_16_JP.ovpn",
-      "proto": "tcp",
-      "host": "111.96.30.151",
-      "port": 1984,
-      "alive": true,
-      "ms": 988
-    },
-    {
-      "file": "server_70_KR.ovpn",
-      "proto": "tcp",
-      "host": "220.83.141.190",
-      "port": 995,
-      "alive": true,
-      "ms": 991
-    },
-    {
-      "file": "server_91_RU.ovpn",
-      "proto": "tcp",
-      "host": "5.79.247.87",
-      "port": 1386,
-      "alive": true,
-      "ms": 991
-    },
-    {
-      "file": "server_65_KR.ovpn",
-      "proto": "tcp",
-      "host": "61.77.25.213",
-      "port": 1908,
-      "alive": true,
-      "ms": 992
-    },
-    {
-      "file": "server_25_KR.ovpn",
-      "proto": "tcp",
-      "host": "121.149.141.149",
-      "port": 1292,
-      "alive": true,
-      "ms": 996
-    },
-    {
-      "file": "server_43_KR.ovpn",
-      "proto": "tcp",
-      "host": "220.122.181.19",
-      "port": 1978,
-      "alive": true,
-      "ms": 1001
-    },
-    {
-      "file": "server_31_KR.ovpn",
-      "proto": "tcp",
-      "host": "211.104.71.136",
-      "port": 1814,
-      "alive": true,
-      "ms": 1002
-    },
-    {
-      "file": "server_88_KR.ovpn",
-      "proto": "tcp",
-      "host": "211.221.75.140",
-      "port": 995,
-      "alive": true,
-      "ms": 1006
-    },
-    {
-      "file": "server_21_KR.ovpn",
-      "proto": "tcp",
-      "host": "115.91.247.102",
-      "port": 1332,
-      "alive": true,
-      "ms": 1007
-    },
-    {
-      "file": "server_18_JP.ovpn",
-      "proto": "tcp",
-      "host": "119.175.43.134",
-      "port": 1258,
-      "alive": true,
-      "ms": 1023
-    },
-    {
-      "file": "server_24_KR.ovpn",
-      "proto": "tcp",
-      "host": "180.182.202.168",
-      "port": 1928,
-      "alive": true,
-      "ms": 1031
+      "ms": 371
     },
     {
       "file": "server_1_JP.ovpn",
       "proto": "tcp",
-      "host": "219.100.37.162",
+      "host": "219.100.37.112",
       "port": 443,
       "alive": true,
-      "ms": 1036
+      "ms": 371
     },
     {
-      "file": "server_63_JP.ovpn",
+      "file": "server_2_JP.ovpn",
       "proto": "tcp",
-      "host": "133.123.1.153",
-      "port": 1487,
+      "host": "219.100.37.221",
+      "port": 443,
       "alive": true,
-      "ms": 4243
-    }
-  ],
-  "dead": [
+      "ms": 379
+    },
     {
-      "file": "server_12_US.ovpn",
+      "file": "server_3_JP.ovpn",
       "proto": "tcp",
-      "host": "172.248.247.17",
-      "port": 1431,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "219.100.37.50",
+      "port": 443,
+      "alive": true,
+      "ms": 379
     },
     {
-      "file": "server_15_JP.ovpn",
+      "file": "server_17_KR.ovpn",
       "proto": "tcp",
-      "host": "106.174.122.123",
-      "port": 1426,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "211.184.24.38",
+      "port": 1400,
+      "alive": true,
+      "ms": 384
     },
     {
-      "file": "server_22_JP.ovpn",
-      "proto": "udp",
-      "host": "122.222.94.18",
-      "port": 1500,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_23_KR.ovpn",
-      "proto": "udp",
-      "host": "125.142.186.87",
-      "port": 1323,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_30_KR.ovpn",
+      "file": "server_32_JP.ovpn",
       "proto": "tcp",
-      "host": "112.187.148.146",
-      "port": 1947,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "153.176.78.15",
+      "port": 1327,
+      "alive": true,
+      "ms": 388
     },
     {
-      "file": "server_32_KR.ovpn",
+      "file": "server_33_KR.ovpn",
       "proto": "tcp",
-      "host": "221.145.88.114",
-      "port": 1909,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "59.7.136.6",
+      "port": 1414,
+      "alive": true,
+      "ms": 391
     },
     {
-      "file": "server_33_BY.ovpn",
+      "file": "server_42_JP.ovpn",
       "proto": "tcp",
-      "host": "213.184.224.127",
-      "port": 1866,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "122.133.21.216",
+      "port": 1749,
+      "alive": true,
+      "ms": 419
     },
     {
-      "file": "server_37_BY.ovpn",
+      "file": "server_25_KG.ovpn",
       "proto": "tcp",
-      "host": "213.184.224.127",
-      "port": 1341,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "213.109.64.130",
+      "port": 1194,
+      "alive": true,
+      "ms": 421
     },
     {
-      "file": "server_40_JP.ovpn",
+      "file": "server_38_JP.ovpn",
       "proto": "tcp",
-      "host": "59.84.204.135",
-      "port": 1919,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "60.66.230.169",
+      "port": 1330,
+      "alive": true,
+      "ms": 437
     },
     {
-      "file": "server_44_KR.ovpn",
+      "file": "server_20_KR.ovpn",
       "proto": "tcp",
-      "host": "220.89.2.86",
-      "port": 1443,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_45_KR.ovpn",
-      "proto": "tcp",
-      "host": "122.153.198.80",
+      "host": "125.139.176.169",
       "port": 995,
-      "alive": false,
-      "error": "TimeoutError"
+      "alive": true,
+      "ms": 464
     },
     {
-      "file": "server_46_JP.ovpn",
+      "file": "server_35_KR.ovpn",
       "proto": "tcp",
-      "host": "153.179.100.211",
-      "port": 1846,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "58.76.160.111",
+      "port": 1471,
+      "alive": true,
+      "ms": 493
     },
     {
-      "file": "server_47_KR.ovpn",
+      "file": "server_65_KR.ovpn",
       "proto": "tcp",
-      "host": "1.240.196.37",
-      "port": 1352,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "112.72.196.6",
+      "port": 1528,
+      "alive": true,
+      "ms": 507
     },
     {
-      "file": "server_49_JP.ovpn",
+      "file": "server_48_IN.ovpn",
       "proto": "tcp",
-      "host": "150.147.53.135",
-      "port": 1386,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_50_JP.ovpn",
-      "proto": "tcp",
-      "host": "125.195.150.39",
-      "port": 1594,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_53_TH.ovpn",
-      "proto": "udp",
-      "host": "27.130.4.146",
-      "port": 1633,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_54_TH.ovpn",
-      "proto": "udp",
-      "host": "183.88.42.63",
-      "port": 1805,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_56_JP.ovpn",
-      "proto": "tcp",
-      "host": "118.156.193.249",
-      "port": 1308,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_57_KR.ovpn",
-      "proto": "tcp",
-      "host": "175.205.27.168",
-      "port": 995,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_58_JP.ovpn",
-      "proto": "tcp",
-      "host": "111.238.167.52",
-      "port": 1512,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_59_JP.ovpn",
-      "proto": "udp",
-      "host": "150.9.168.88",
-      "port": 1572,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_60_JP.ovpn",
-      "proto": "tcp",
-      "host": "106.155.69.27",
-      "port": 1507,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_61_JP.ovpn",
-      "proto": "tcp",
-      "host": "210.148.238.80",
-      "port": 1629,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_62_JP.ovpn",
-      "proto": "tcp",
-      "host": "121.105.128.22",
-      "port": 1860,
-      "alive": false,
-      "error": "TimeoutError"
+      "host": "27.4.116.188",
+      "port": 1612,
+      "alive": true,
+      "ms": 510
     },
     {
       "file": "server_64_JP.ovpn",
       "proto": "tcp",
-      "host": "119.26.205.70",
-      "port": 1479,
+      "host": "42.144.208.76",
+      "port": 1815,
+      "alive": true,
+      "ms": 514
+    },
+    {
+      "file": "server_81_JP.ovpn",
+      "proto": "tcp",
+      "host": "122.133.213.251",
+      "port": 1993,
+      "alive": true,
+      "ms": 522
+    },
+    {
+      "file": "server_19_KR.ovpn",
+      "proto": "tcp",
+      "host": "121.187.145.64",
+      "port": 995,
+      "alive": true,
+      "ms": 526
+    },
+    {
+      "file": "server_94_JP.ovpn",
+      "proto": "tcp",
+      "host": "180.147.212.214",
+      "port": 1590,
+      "alive": true,
+      "ms": 537
+    },
+    {
+      "file": "server_16_RO.ovpn",
+      "proto": "tcp",
+      "host": "217.138.212.62",
+      "port": 443,
+      "alive": true,
+      "ms": 572
+    },
+    {
+      "file": "server_59_VN.ovpn",
+      "proto": "tcp",
+      "host": "113.22.125.144",
+      "port": 1677,
+      "alive": true,
+      "ms": 598
+    },
+    {
+      "file": "server_57_JP.ovpn",
+      "proto": "tcp",
+      "host": "14.193.160.186",
+      "port": 1385,
+      "alive": true,
+      "ms": 625
+    },
+    {
+      "file": "server_29_VN.ovpn",
+      "proto": "tcp",
+      "host": "42.117.205.248",
+      "port": 995,
+      "alive": true,
+      "ms": 657
+    },
+    {
+      "file": "server_93_JP.ovpn",
+      "proto": "tcp",
+      "host": "133.155.12.226",
+      "port": 1650,
+      "alive": true,
+      "ms": 706
+    },
+    {
+      "file": "server_41_JP.ovpn",
+      "proto": "tcp",
+      "host": "211.133.233.189",
+      "port": 1533,
+      "alive": true,
+      "ms": 714
+    },
+    {
+      "file": "server_46_PL.ovpn",
+      "proto": "tcp",
+      "host": "83.9.100.82",
+      "port": 1345,
+      "alive": true,
+      "ms": 879
+    },
+    {
+      "file": "server_14_VN.ovpn",
+      "proto": "tcp",
+      "host": "113.22.125.144",
+      "port": 1343,
+      "alive": true,
+      "ms": 886
+    },
+    {
+      "file": "server_31_JP.ovpn",
+      "proto": "tcp",
+      "host": "126.71.89.132",
+      "port": 1780,
+      "alive": true,
+      "ms": 976
+    },
+    {
+      "file": "server_21_KR.ovpn",
+      "proto": "tcp",
+      "host": "121.154.37.176",
+      "port": 995,
+      "alive": true,
+      "ms": 995
+    },
+    {
+      "file": "server_15_KR.ovpn",
+      "proto": "tcp",
+      "host": "211.216.167.19",
+      "port": 1954,
+      "alive": true,
+      "ms": 1019
+    },
+    {
+      "file": "server_22_JP.ovpn",
+      "proto": "tcp",
+      "host": "175.177.48.30",
+      "port": 1629,
+      "alive": true,
+      "ms": 1031
+    },
+    {
+      "file": "server_34_KR.ovpn",
+      "proto": "tcp",
+      "host": "175.205.205.169",
+      "port": 1811,
+      "alive": true,
+      "ms": 1048
+    }
+  ],
+  "dead": [
+    {
+      "file": "server_12_JP.ovpn",
+      "proto": "tcp",
+      "host": "153.171.151.79",
+      "port": 1936,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_18_RU.ovpn",
+      "proto": "udp",
+      "host": "93.157.20.218",
+      "port": 4572,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_24_KR.ovpn",
+      "proto": "tcp",
+      "host": "220.149.155.115",
+      "port": 1726,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_27_KR.ovpn",
+      "proto": "tcp",
+      "host": "124.111.152.70",
+      "port": 1463,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_36_KR.ovpn",
+      "proto": "tcp",
+      "host": "121.183.185.101",
+      "port": 995,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_37_KR.ovpn",
+      "proto": "tcp",
+      "host": "218.159.1.213",
+      "port": 1745,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_39_US.ovpn",
+      "proto": "tcp",
+      "host": "64.44.31.151",
+      "port": 1194,
+      "alive": false,
+      "error": "not an OpenVPN server reply"
+    },
+    {
+      "file": "server_40_TH.ovpn",
+      "proto": "tcp",
+      "host": "180.183.139.52",
+      "port": 1736,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_43_KR.ovpn",
+      "proto": "tcp",
+      "host": "61.77.182.135",
+      "port": 1211,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_44_VN.ovpn",
+      "proto": "tcp",
+      "host": "118.68.245.151",
+      "port": 1528,
+      "alive": false,
+      "error": "ConnectionRefusedError"
+    },
+    {
+      "file": "server_47_JP.ovpn",
+      "proto": "tcp",
+      "host": "126.142.36.89",
+      "port": 1642,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_49_JP.ovpn",
+      "proto": "tcp",
+      "host": "219.28.221.153",
+      "port": 1808,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_50_JP.ovpn",
+      "proto": "udp",
+      "host": "61.23.186.103",
+      "port": 22058,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_51_KR.ovpn",
+      "proto": "tcp",
+      "host": "183.96.45.53",
+      "port": 995,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_52_KR.ovpn",
+      "proto": "tcp",
+      "host": "218.146.7.223",
+      "port": 1460,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_53_KR.ovpn",
+      "proto": "tcp",
+      "host": "183.91.239.10",
+      "port": 1414,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_54_JP.ovpn",
+      "proto": "udp",
+      "host": "133.32.134.187",
+      "port": 9355,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_55_TH.ovpn",
+      "proto": "udp",
+      "host": "27.130.6.221",
+      "port": 45211,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_56_RU.ovpn",
+      "proto": "udp",
+      "host": "31.207.182.212",
+      "port": 1847,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_58_KR.ovpn",
+      "proto": "tcp",
+      "host": "220.126.179.96",
+      "port": 1411,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_60_KR.ovpn",
+      "proto": "tcp",
+      "host": "183.104.124.77",
+      "port": 1847,
+      "alive": false,
+      "error": "ConnectionRefusedError"
+    },
+    {
+      "file": "server_61_RU.ovpn",
+      "proto": "tcp",
+      "host": "109.173.124.244",
+      "port": 1356,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_62_RU.ovpn",
+      "proto": "tcp",
+      "host": "188.242.98.251",
+      "port": 1610,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_63_KR.ovpn",
+      "proto": "tcp",
+      "host": "222.120.101.165",
+      "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
       "file": "server_66_KR.ovpn",
       "proto": "tcp",
-      "host": "112.212.255.167",
-      "port": 1530,
+      "host": "59.24.140.74",
+      "port": 1937,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_67_JP.ovpn",
+      "proto": "udp",
+      "host": "138.64.250.173",
+      "port": 27690,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_67_KR.ovpn",
-      "proto": "tcp",
-      "host": "14.53.94.32",
-      "port": 1400,
+      "file": "server_68_JP.ovpn",
+      "proto": "udp",
+      "host": "217.178.19.92",
+      "port": 31390,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_68_KR.ovpn",
+      "file": "server_69_KR.ovpn",
       "proto": "tcp",
-      "host": "220.73.251.145",
+      "host": "121.188.221.159",
       "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_69_JP.ovpn",
-      "proto": "udp",
-      "host": "143.189.226.118",
-      "port": 1195,
+      "file": "server_70_KR.ovpn",
+      "proto": "tcp",
+      "host": "219.251.199.201",
+      "port": 1605,
       "alive": false,
-      "error": "TimeoutError"
+      "error": "OSError"
     },
     {
-      "file": "server_71_JP.ovpn",
-      "proto": "udp",
-      "host": "138.64.81.196",
-      "port": 26236,
+      "file": "server_71_ID.ovpn",
+      "proto": "tcp",
+      "host": "118.137.14.19",
+      "port": 1608,
       "alive": false,
       "error": "TimeoutError"
     },
     {
       "file": "server_72_KR.ovpn",
       "proto": "tcp",
-      "host": "222.121.186.98",
-      "port": 1807,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_73_KR.ovpn",
-      "proto": "tcp",
-      "host": "14.39.34.198",
+      "host": "221.144.252.201",
       "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_74_JP.ovpn",
+      "file": "server_73_RU.ovpn",
       "proto": "tcp",
-      "host": "223.217.3.209",
-      "port": 1680,
+      "host": "77.223.89.206",
+      "port": 1388,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_74_KR.ovpn",
+      "proto": "tcp",
+      "host": "119.196.211.29",
+      "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
       "file": "server_75_KR.ovpn",
       "proto": "tcp",
-      "host": "121.188.109.2",
-      "port": 995,
+      "host": "14.58.104.170",
+      "port": 1727,
       "alive": false,
-      "error": "TimeoutError"
+      "error": "OSError"
     },
     {
-      "file": "server_76_JP.ovpn",
-      "proto": "udp",
-      "host": "133.32.130.83",
-      "port": 8248,
+      "file": "server_76_KR.ovpn",
+      "proto": "tcp",
+      "host": "210.178.120.230",
+      "port": 1674,
       "alive": false,
-      "error": "TimeoutError"
+      "error": "OSError"
     },
     {
       "file": "server_77_KR.ovpn",
       "proto": "tcp",
-      "host": "119.197.200.143",
-      "port": 1483,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_78_KR.ovpn",
-      "proto": "tcp",
-      "host": "121.156.157.100",
-      "port": 1885,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_79_KR.ovpn",
-      "proto": "tcp",
-      "host": "222.114.55.155",
+      "host": "59.24.63.227",
       "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_80_KR.ovpn",
+      "file": "server_78_RU.ovpn",
       "proto": "tcp",
-      "host": "222.120.121.9",
+      "host": "92.37.193.73",
+      "port": 1518,
+      "alive": false,
+      "error": "TimeoutError"
+    },
+    {
+      "file": "server_79_RU.ovpn",
+      "proto": "tcp",
+      "host": "31.207.182.212",
+      "port": 1578,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_80_RU.ovpn",
+      "proto": "tcp",
+      "host": "176.214.0.139",
       "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_81_KR.ovpn",
+      "file": "server_83_RU.ovpn",
       "proto": "tcp",
-      "host": "211.216.232.155",
-      "port": 1663,
+      "host": "81.162.40.52",
+      "port": 1735,
+      "alive": false,
+      "error": "OSError"
+    },
+    {
+      "file": "server_84_JP.ovpn",
+      "proto": "udp",
+      "host": "126.158.44.28",
+      "port": 24832,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_83_KR.ovpn",
-      "proto": "tcp",
-      "host": "118.45.24.210",
-      "port": 1780,
+      "file": "server_85_RU.ovpn",
+      "proto": "udp",
+      "host": "212.164.29.45",
+      "port": 1865,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_84_KR.ovpn",
+      "file": "server_87_RU.ovpn",
       "proto": "tcp",
-      "host": "118.32.78.103",
-      "port": 995,
+      "host": "88.206.115.10",
+      "port": 1680,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_85_KR.ovpn",
-      "proto": "tcp",
-      "host": "1.240.213.9",
-      "port": 995,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_86_KR.ovpn",
-      "proto": "tcp",
-      "host": "14.38.125.49",
-      "port": 995,
-      "alive": false,
-      "error": "TimeoutError"
-    },
-    {
-      "file": "server_87_KR.ovpn",
-      "proto": "tcp",
-      "host": "121.148.75.60",
-      "port": 1830,
+      "file": "server_88_RU.ovpn",
+      "proto": "udp",
+      "host": "31.180.217.157",
+      "port": 1298,
       "alive": false,
       "error": "TimeoutError"
     },
     {
       "file": "server_89_KR.ovpn",
       "proto": "tcp",
-      "host": "222.239.115.228",
-      "port": 1593,
+      "host": "112.156.19.217",
+      "port": 995,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_90_KR.ovpn",
+      "file": "server_90_BY.ovpn",
       "proto": "tcp",
-      "host": "182.213.165.128",
-      "port": 1294,
+      "host": "46.216.9.205",
+      "port": 1296,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_93_JP.ovpn",
-      "proto": "tcp",
-      "host": "42.148.85.217",
-      "port": 1702,
+      "file": "server_91_RU.ovpn",
+      "proto": "udp",
+      "host": "91.215.90.173",
+      "port": 8324,
       "alive": false,
       "error": "TimeoutError"
     },
     {
-      "file": "server_94_KR.ovpn",
+      "file": "server_92_RU.ovpn",
       "proto": "tcp",
-      "host": "59.11.40.19",
-      "port": 1410,
+      "host": "2.63.121.171",
+      "port": 1203,
       "alive": false,
-      "error": "TimeoutError"
+      "error": "OSError"
     }
   ]
 }
