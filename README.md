@@ -6,61 +6,55 @@ by `prune.py` (see `.github/workflows/refresh.yml`).
 
 **Login for every server: username `vpn`, password `vpn`.**
 
-**51 live / 46 dead removed** — checked 2026-12-13 02:51 UTC
+**45 live / 49 dead removed** — checked 2026-12-13 17:32 UTC
 
 | Config | Country | Protocol | Handshake time (from checker) | Upstream speed |
 |---|---|---|---|---|
-| [server_19_JP.ovpn](./configs/server_19_JP.ovpn) | Japan | UDP 1195 | 168 ms | 799.0 Mbps |
-| [server_70_JP.ovpn](./configs/server_70_JP.ovpn) | Japan | UDP 1990 | 178 ms | 89.2 Mbps |
-| [server_57_TH.ovpn](./configs/server_57_TH.ovpn) | Thailand | UDP 1208 | 253 ms | 527.0 Mbps |
-| [server_77_US.ovpn](./configs/server_77_US.ovpn) | United States | TCP 443 | 296 ms | 516.9 Mbps |
-| [server_5_JP.ovpn](./configs/server_5_JP.ovpn) | Japan | TCP 443 | 408 ms | 179.9 Mbps |
-| [server_3_JP.ovpn](./configs/server_3_JP.ovpn) | Japan | TCP 443 | 411 ms | 439.6 Mbps |
-| [server_6_JP.ovpn](./configs/server_6_JP.ovpn) | Japan | TCP 443 | 412 ms | 172.4 Mbps |
-| [server_2_JP.ovpn](./configs/server_2_JP.ovpn) | Japan | TCP 443 | 414 ms | 176.4 Mbps |
-| [server_8_JP.ovpn](./configs/server_8_JP.ovpn) | Japan | TCP 443 | 414 ms | 152.1 Mbps |
-| [server_1_JP.ovpn](./configs/server_1_JP.ovpn) | Japan | TCP 443 | 415 ms | 281.2 Mbps |
-| [server_22_JP.ovpn](./configs/server_22_JP.ovpn) | Japan | TCP 443 | 415 ms | 176.1 Mbps |
-| [server_23_JP.ovpn](./configs/server_23_JP.ovpn) | Japan | TCP 443 | 415 ms | 153.4 Mbps |
-| [server_12_JP.ovpn](./configs/server_12_JP.ovpn) | Japan | TCP 443 | 416 ms | 318.3 Mbps |
-| [server_13_JP.ovpn](./configs/server_13_JP.ovpn) | Japan | TCP 443 | 416 ms | 166.3 Mbps |
-| [server_10_JP.ovpn](./configs/server_10_JP.ovpn) | Japan | TCP 443 | 417 ms | 176.2 Mbps |
-| [server_11_JP.ovpn](./configs/server_11_JP.ovpn) | Japan | TCP 443 | 417 ms | 190.8 Mbps |
-| [server_94_HR.ovpn](./configs/server_94_HR.ovpn) | Croatia (LOCAL Name: Hrvatska) | TCP 443 | 417 ms | 207.1 Mbps |
-| [server_7_JP.ovpn](./configs/server_7_JP.ovpn) | Japan | TCP 443 | 419 ms | 280.4 Mbps |
-| [server_50_KR.ovpn](./configs/server_50_KR.ovpn) | Korea Republic of | TCP 1806 | 483 ms | 214.4 Mbps |
-| [server_39_JP.ovpn](./configs/server_39_JP.ovpn) | Japan | TCP 1889 | 486 ms | 72.7 Mbps |
-| [server_44_JP.ovpn](./configs/server_44_JP.ovpn) | Japan | TCP 1452 | 486 ms | 571.8 Mbps |
-| [server_20_JP.ovpn](./configs/server_20_JP.ovpn) | Japan | TCP 443 | 496 ms | 480.2 Mbps |
-| [server_9_JP.ovpn](./configs/server_9_JP.ovpn) | Japan | TCP 443 | 525 ms | 202.6 Mbps |
-| [server_4_JP.ovpn](./configs/server_4_JP.ovpn) | Japan | TCP 443 | 529 ms | 231.0 Mbps |
-| [server_21_RO.ovpn](./configs/server_21_RO.ovpn) | Romania | TCP 443 | 557 ms | 487.9 Mbps |
-| [server_0_JP.ovpn](./configs/server_0_JP.ovpn) | Japan | TCP 443 | 911 ms | 309.1 Mbps |
-| [server_64_JP.ovpn](./configs/server_64_JP.ovpn) | Japan | TCP 1252 | 943 ms | 976.5 Mbps |
-| [server_54_JP.ovpn](./configs/server_54_JP.ovpn) | Japan | TCP 1365 | 951 ms | 802.8 Mbps |
-| [server_96_JP.ovpn](./configs/server_96_JP.ovpn) | Japan | TCP 1804 | 961 ms | 65.1 Mbps |
-| [server_25_KR.ovpn](./configs/server_25_KR.ovpn) | Korea Republic of | TCP 1410 | 963 ms | 182.9 Mbps |
-| [server_37_JP.ovpn](./configs/server_37_JP.ovpn) | Japan | TCP 1213 | 963 ms | 97.5 Mbps |
-| [server_15_JP.ovpn](./configs/server_15_JP.ovpn) | Japan | TCP 1377 | 966 ms | 144.3 Mbps |
-| [server_27_JP.ovpn](./configs/server_27_JP.ovpn) | Japan | TCP 1615 | 972 ms | 356.1 Mbps |
-| [server_28_KR.ovpn](./configs/server_28_KR.ovpn) | Korea Republic of | TCP 995 | 974 ms | 86.6 Mbps |
-| [server_36_KR.ovpn](./configs/server_36_KR.ovpn) | Korea Republic of | TCP 1468 | 974 ms | 92.2 Mbps |
-| [server_26_KR.ovpn](./configs/server_26_KR.ovpn) | Korea Republic of | TCP 1632 | 975 ms | 27.6 Mbps |
-| [server_49_JP.ovpn](./configs/server_49_JP.ovpn) | Japan | TCP 1775 | 975 ms | 384.2 Mbps |
-| [server_60_JP.ovpn](./configs/server_60_JP.ovpn) | Japan | TCP 1920 | 978 ms | 29.9 Mbps |
-| [server_18_KR.ovpn](./configs/server_18_KR.ovpn) | Korea Republic of | TCP 995 | 979 ms | 95.0 Mbps |
-| [server_66_KR.ovpn](./configs/server_66_KR.ovpn) | Korea Republic of | TCP 1301 | 987 ms | 57.7 Mbps |
-| [server_17_KR.ovpn](./configs/server_17_KR.ovpn) | Korea Republic of | TCP 1604 | 989 ms | 698.0 Mbps |
-| [server_59_JP.ovpn](./configs/server_59_JP.ovpn) | Japan | TCP 1330 | 990 ms | 32.3 Mbps |
-| [server_75_KR.ovpn](./configs/server_75_KR.ovpn) | Korea Republic of | TCP 1510 | 997 ms | 478.3 Mbps |
-| [server_92_KR.ovpn](./configs/server_92_KR.ovpn) | Korea Republic of | TCP 995 | 999 ms | 24.3 Mbps |
-| [server_29_KR.ovpn](./configs/server_29_KR.ovpn) | Korea Republic of | TCP 995 | 1000 ms | 157.1 Mbps |
-| [server_41_KR.ovpn](./configs/server_41_KR.ovpn) | Korea Republic of | TCP 1295 | 1000 ms | 56.7 Mbps |
-| [server_72_KR.ovpn](./configs/server_72_KR.ovpn) | Korea Republic of | TCP 995 | 1005 ms | 94.3 Mbps |
-| [server_14_AU.ovpn](./configs/server_14_AU.ovpn) | Australia | TCP 1785 | 1052 ms | 424.3 Mbps |
-| [server_82_US.ovpn](./configs/server_82_US.ovpn) | United States | TCP 1841 | 1074 ms | 311.5 Mbps |
-| [server_51_VN.ovpn](./configs/server_51_VN.ovpn) | Viet Nam | TCP 1206 | 1101 ms | 353.3 Mbps |
-| [server_24_KR.ovpn](./configs/server_24_KR.ovpn) | Korea Republic of | TCP 1362 | 1272 ms | 288.0 Mbps |
+| [server_34_GB.ovpn](./configs/server_34_GB.ovpn) | United Kingdom | UDP 12688 | 115 ms | 248.8 Mbps |
+| [server_25_IN.ovpn](./configs/server_25_IN.ovpn) | India | UDP 19485 | 250 ms | 70.0 Mbps |
+| [server_4_JP.ovpn](./configs/server_4_JP.ovpn) | Japan | TCP 443 | 373 ms | 327.7 Mbps |
+| [server_5_JP.ovpn](./configs/server_5_JP.ovpn) | Japan | TCP 443 | 374 ms | 255.0 Mbps |
+| [server_9_JP.ovpn](./configs/server_9_JP.ovpn) | Japan | TCP 443 | 374 ms | 245.2 Mbps |
+| [server_8_JP.ovpn](./configs/server_8_JP.ovpn) | Japan | TCP 443 | 376 ms | 548.2 Mbps |
+| [server_3_JP.ovpn](./configs/server_3_JP.ovpn) | Japan | TCP 443 | 377 ms | 251.6 Mbps |
+| [server_17_JP.ovpn](./configs/server_17_JP.ovpn) | Japan | TCP 443 | 379 ms | 235.8 Mbps |
+| [server_24_JP.ovpn](./configs/server_24_JP.ovpn) | Japan | TCP 443 | 379 ms | 241.0 Mbps |
+| [server_26_JP.ovpn](./configs/server_26_JP.ovpn) | Japan | TCP 443 | 379 ms | 220.9 Mbps |
+| [server_2_JP.ovpn](./configs/server_2_JP.ovpn) | Japan | TCP 443 | 379 ms | 796.9 Mbps |
+| [server_0_JP.ovpn](./configs/server_0_JP.ovpn) | Japan | TCP 443 | 380 ms | 450.4 Mbps |
+| [server_10_JP.ovpn](./configs/server_10_JP.ovpn) | Japan | TCP 443 | 380 ms | 249.5 Mbps |
+| [server_12_JP.ovpn](./configs/server_12_JP.ovpn) | Japan | TCP 443 | 380 ms | 342.2 Mbps |
+| [server_27_JP.ovpn](./configs/server_27_JP.ovpn) | Japan | TCP 443 | 381 ms | 222.4 Mbps |
+| [server_14_JP.ovpn](./configs/server_14_JP.ovpn) | Japan | TCP 443 | 382 ms | 444.7 Mbps |
+| [server_7_JP.ovpn](./configs/server_7_JP.ovpn) | Japan | TCP 443 | 384 ms | 1138.9 Mbps |
+| [server_1_JP.ovpn](./configs/server_1_JP.ovpn) | Japan | TCP 443 | 389 ms | 249.8 Mbps |
+| [server_15_JP.ovpn](./configs/server_15_JP.ovpn) | Japan | TCP 1891 | 443 ms | 181.6 Mbps |
+| [server_18_JP.ovpn](./configs/server_18_JP.ovpn) | Japan | TCP 1999 | 443 ms | 131.8 Mbps |
+| [server_20_UA.ovpn](./configs/server_20_UA.ovpn) | Ukraine | TCP 5555 | 464 ms | 34.0 Mbps |
+| [server_6_JP.ovpn](./configs/server_6_JP.ovpn) | Japan | TCP 443 | 489 ms | 314.6 Mbps |
+| [server_21_RO.ovpn](./configs/server_21_RO.ovpn) | Romania | TCP 443 | 583 ms | 621.5 Mbps |
+| [server_11_US.ovpn](./configs/server_11_US.ovpn) | United States | TCP 1402 | 690 ms | 282.0 Mbps |
+| [server_82_JP.ovpn](./configs/server_82_JP.ovpn) | Japan | TCP 1780 | 751 ms | 170.4 Mbps |
+| [server_56_MX.ovpn](./configs/server_56_MX.ovpn) | Mexico | TCP 1629 | 778 ms | 174.3 Mbps |
+| [server_72_FR.ovpn](./configs/server_72_FR.ovpn) | France | TCP 1942 | 883 ms | 135.1 Mbps |
+| [server_43_JP.ovpn](./configs/server_43_JP.ovpn) | Japan | TCP 1645 | 910 ms | 934.2 Mbps |
+| [server_19_JP.ovpn](./configs/server_19_JP.ovpn) | Japan | TCP 1955 | 912 ms | 254.8 Mbps |
+| [server_50_JP.ovpn](./configs/server_50_JP.ovpn) | Japan | TCP 1916 | 914 ms | 1773.2 Mbps |
+| [server_46_JP.ovpn](./configs/server_46_JP.ovpn) | Japan | TCP 1856 | 915 ms | 399.7 Mbps |
+| [server_16_JP.ovpn](./configs/server_16_JP.ovpn) | Japan | TCP 1377 | 927 ms | 157.9 Mbps |
+| [server_33_JP.ovpn](./configs/server_33_JP.ovpn) | Japan | TCP 1346 | 931 ms | 454.4 Mbps |
+| [server_57_JP.ovpn](./configs/server_57_JP.ovpn) | Japan | TCP 1949 | 935 ms | 174.7 Mbps |
+| [server_66_KR.ovpn](./configs/server_66_KR.ovpn) | Korea Republic of | TCP 1742 | 942 ms | 181.0 Mbps |
+| [server_55_KR.ovpn](./configs/server_55_KR.ovpn) | Korea Republic of | TCP 995 | 945 ms | 84.7 Mbps |
+| [server_22_KR.ovpn](./configs/server_22_KR.ovpn) | Korea Republic of | TCP 1597 | 948 ms | 350.8 Mbps |
+| [server_70_JP.ovpn](./configs/server_70_JP.ovpn) | Japan | TCP 1201 | 948 ms | 54.9 Mbps |
+| [server_53_JP.ovpn](./configs/server_53_JP.ovpn) | Japan | TCP 1494 | 949 ms | 1054.6 Mbps |
+| [server_69_KR.ovpn](./configs/server_69_KR.ovpn) | Korea Republic of | TCP 1904 | 951 ms | 94.6 Mbps |
+| [server_23_KR.ovpn](./configs/server_23_KR.ovpn) | Korea Republic of | TCP 1679 | 954 ms | 121.1 Mbps |
+| [server_40_KR.ovpn](./configs/server_40_KR.ovpn) | Korea Republic of | TCP 1386 | 960 ms | 42.4 Mbps |
+| [server_31_JP.ovpn](./configs/server_31_JP.ovpn) | Japan | TCP 1702 | 985 ms | 121.3 Mbps |
+| [server_13_AU.ovpn](./configs/server_13_AU.ovpn) | Australia | TCP 1785 | 1055 ms | 371.6 Mbps |
+| [server_48_TH.ovpn](./configs/server_48_TH.ovpn) | Thailand | TCP 1394 | 1076 ms | 220.4 Mbps |
 
 
 ## How to connect
